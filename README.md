@@ -1,11 +1,3 @@
-## Proyecto Integrador React Etapa 4:
+## Live Demo: https://dreamy-druid-6498e7.netlify.app/
 
-## Luis David Negrete Otero
-
-### Link al Repo en GitHub : https://github.com/Davi-Negrete/Proyecto_Integrador_React
-
-
-
-
-
-
+## Backend Repository : https://github.com/DaviNegrete-Dev/ecommerce-backend
