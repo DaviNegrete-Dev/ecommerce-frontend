@@ -7,6 +7,9 @@ import NoEcontrado from "../pages/NoEcontrado"
 import Carrito from "../pages/Carrito"
 import DetalleProducto from "../pages/DetalleProducto"
 
+import Login from "../pages/Login"
+import ProtectedRoute from "../components/ProtectedRoute"
+
 
 const Rutas = () => {
 
@@ -25,8 +28,16 @@ const Rutas = () => {
                 element: <Contacto/>
            },
            {
-                path: '/alta',
-                element: <Alta/>
+               path: '/login',
+               element: <Login />
+           },
+           {
+               path: '/alta',
+               element: (
+                    <ProtectedRoute>
+                         <Alta />
+                    </ProtectedRoute>
+               )
            },
            {
                 path: '*',

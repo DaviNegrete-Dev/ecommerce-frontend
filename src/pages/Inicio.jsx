@@ -16,7 +16,7 @@ const Inicio = () => {
           <section className="section-cards">
             <header className="section-cards__header">
               <div className="section-cards__header__h1__h3">
-                <h1>¡Bienvenido al lugar más fácil y rápido para decorar tu hogar!</h1>
+                <h1 className='section-cards__header__h1'>¡Bienvenido al lugar más fácil y rápido para decorar tu hogar!</h1>
                 <h3 className="section-cards__header__h3">Estos son todos los diseños y muebles disponibles:</h3>
               </div>
             </header>

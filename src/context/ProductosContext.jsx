@@ -2,6 +2,8 @@ import { useEffect, useState } from "react"
 import { createContext } from "react"
 import { helperPeticionesHttp } from "../helpers/helper-peticiones-http"
 
+import { useAuth } from './AuthContext'
+
 // ! Creamos el Contexto
 
 const ProductosContext = createContext()
@@ -14,6 +16,8 @@ const ProductosProvider = ( { children } ) => {
     const url = import.meta.env.VITE_BACKEND_PRODUCTOS
     const [productos, setProductos] = useState(null)
     const [productoAEditar, setProductoAEditar] = useState(null)
+
+    const { token } = useAuth()
     
     useEffect(() => {
         getAllProductos()
@@ -40,7 +44,10 @@ const ProductosProvider = ( { children } ) => {
         
             const options = {
                 method: 'POST',
-                headers: { 'content-type' : 'application/json'},
+                headers: {
+                    'Content-Type': 'application/json',
+                    Authorization: `Bearer ${token}`
+                },
                 body: JSON.stringify(nuevoProducto)
             }
 
@@ -60,7 +67,10 @@ const ProductosProvider = ( { children } ) => {
         
             const options = {
                 method: 'PUT',
-                headers: { 'content-type' : 'application/json' },
+                headers: {
+                    'Content-Type': 'application/json',
+                    Authorization: `Bearer ${token}`
+                },
                 body: JSON.stringify(ProductoEditado)
             }
 
@@ -86,7 +96,10 @@ const ProductosProvider = ( { children } ) => {
             const urlEliminacion = url + id
 
             const options = {
-                method: 'DELETE'
+                method: 'DELETE',
+                headers: {
+                    Authorization: `Bearer ${token}`
+                }
             }
 
             const dataEliminada = await helperPeticionesHttp(urlEliminacion, options)

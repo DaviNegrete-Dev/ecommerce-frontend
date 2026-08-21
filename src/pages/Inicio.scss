@@ -105,6 +105,96 @@
 
         }
 
+        &__h1 {
+
+            @media screen and (min-width: 340px) {
+                font-size: 1.6em;
+                width: 17rem;
+            }
+
+            @media screen and (min-width:400px) {
+             
+                & {
+                    width: 19.85rem;
+                }
+
+            }
+
+             @media screen and (min-width:430px) {
+             
+                & {
+                    width: 21.05rem;
+                }
+
+            }
+
+            @media screen and (min-width:526px) {
+            
+                & {
+                    width: 24rem;
+                }
+    
+            }
+
+            @media screen and (min-width:740px) {
+            
+                & {
+                    width: 30rem;
+                }
+    
+            }
+
+            @media screen and (min-width:885px) {
+            
+                & {
+                    width: 39rem;
+                }
+    
+            }
+
+            
+            @media screen and (min-width:1035px) {
+                     
+                & {
+                    width: 42rem; 
+                }
+            
+            }
+
+            @media screen and (min-width:1268px) {
+                     
+                & {
+                    width: 45rem; 
+                }
+            
+            }
+
+            @media screen and (min-width:1483px) {
+                     
+                & {
+                    width: 48rem; 
+                }
+            
+            }
+
+            @media screen and (min-width:1570px) {
+                     
+                & {
+                    width: 49rem; 
+                }
+            
+            }
+
+            @media screen and (min-width:1759px) {
+                     
+                & {
+                    width: 58rem; 
+                }
+            
+            }
+
+        }
+
 
         &__h3 {
             margin-top: 6rem;
@@ -118,8 +208,8 @@
                 
                 & {
                     padding: 0.35rem;
-                    margin-top: 5.5rem;
-                   
+                    margin-top: 7.5rem;
+                    width: 17rem;
                 }
 
             }
@@ -127,9 +217,10 @@
             @media screen and (min-width:400px) {
              
                 & {
-                    margin-top: 5rem;
+                    margin-top: 7rem;
                     font-size: 1.42em;
-                    padding: 0.4rem;
+                    padding: 0.3rem;
+                    width: 19.85rem;
                 }
 
             }
@@ -138,9 +229,10 @@
             @media screen and (min-width:426px) {
                 
                 & {
-                    margin-top: 6.5rem;
-                    font-size: 1.44em;
-                    padding: 0.58rem;
+                    margin-top: 8.9rem;
+                    font-size: 1.3em;
+                    padding: 0.3rem;
+                    width: 21.05rem;
                 }
 
             }
@@ -157,7 +249,9 @@
             @media screen and (min-width:526px) {
             
                 & {
-                    margin-top: 9rem;
+                    margin-top: 9.9rem;
+                    width: 24rem;
+                    padding: 0.5rem;
                 }
     
             }
@@ -344,7 +438,8 @@
                      
                         & {
                             padding: 0.5rem; 
-                            margin-top: 15rem;
+                            margin-top: 20rem;
+                            width: 30rem;
                         }
         
                     }
@@ -353,7 +448,8 @@
                     @media screen and (min-width:885px) {
                      
                         & {
-                            margin-top: 20rem;
+                            margin-top: 24rem;
+                            width: 38rem;
                         }
         
                     }
@@ -361,7 +457,9 @@
                     @media screen and (min-width:1035px) {
                      
                         & {
-                            margin-top: 24rem;
+                            margin-top: 27rem;
+                            width: 43rem;
+                            padding: 0.2rem;
                         }
             
                    }
@@ -370,7 +468,8 @@
                    @media screen and (min-width:1180px) {
                          
                         & {
-                            margin-top: 27rem;
+                            margin-top: 31rem;
+                            padding: 0.2rem;
                         }
         
                     }
@@ -378,7 +477,9 @@
                     @media screen and (min-width:1268px) {
                          
                         & {
-                            padding: 0.75rem;
+                            padding: 0.5rem;
+                            margin-top: 33rem;
+                            width: 45rem;
                         }
         
                     }
@@ -386,7 +487,7 @@
                     @media screen and (min-width:1281px) {
                          
                         & {
-                            padding: 1.1rem;
+                            padding: 0.4rem;
                         }
         
                     }
@@ -394,7 +495,9 @@
                     @media screen and (min-width:1300px) {
                          
                         & {
-                            padding: 0.25rem;
+                            padding: 0rem;
+                            margin-top: 29rem;
+                    
                         }
         
                     }    
@@ -402,7 +505,7 @@
                     @media screen and (min-width:1325px) {
                          
                         & {
-                            margin-top: 31rem;
+                            margin-top: 34.5rem;
                         }
         
                     } 
@@ -410,8 +513,19 @@
          
                     @media screen and (min-width:1483px) {
                      
-                        & {
-                           padding: 1rem; 
+                        & { 
+                           width: 48rem;
+                           margin-top: 36.5rem;
+                        }
+         
+                    }
+
+                    @media screen and (min-width:1570px) {
+                     
+                        & { 
+                           width: 49rem;
+                           margin-top: 36rem;
+                           padding: 0.1rem;
                         }
          
                     }
@@ -420,7 +534,8 @@
                     @media screen and (min-width:1759px) {
                      
                         & {
-                           padding: 1.75rem; 
+                            margin-top: 35rem;
+                            width: 58rem;
                         }
          
                     }
@@ -428,7 +543,8 @@
                     @media screen and (min-width:1807px) {
                      
                         & {
-                           padding: 2.2rem; 
+                           padding: 0.75rem; 
+                           margin-top: 37.5rem;
                         }
          
                     }
