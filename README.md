@@ -22,3 +22,14 @@ Frontend for a full-stack e-commerce application.
 ## Live Demo
 
 [View Live Demo](https://lamuebleria-store.netlify.app/)
+
+## Important Information
+
+This is a portfolio project created for learning and demonstration purposes.
+The application uses mock data for products, company details, and business information.
+
+## Copyright
+
+© 2026 David Negrete. All rights reserved.
+
+This repository is published for portfolio and demonstration purposes only.
